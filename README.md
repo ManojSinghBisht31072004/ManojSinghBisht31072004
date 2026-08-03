@@ -15,7 +15,7 @@ Email Me 👉 ✉️ manojbisht31072004@gmail.com For Collaboration/Project or A
 ---
 
 ### 🚀 About Me
-`SDE + AI Engineer | Python, DSA, System Design | FastAPI, Docker, REST APIs | LLMs, RAG, LangChain, Vector DBs | Building production-grade GenAI systems`
+`SDE + AI Engineer | Python, DSA, System Design | FastAPI, Docker, REST APIs | LLMs, RAG, LangChain, Vector DBs | DevOps | Building production-grade GenAI systems`
 
 ---
 
