@@ -20,7 +20,7 @@ Email Me 👉 ✉️ manojbisht31072004@gmail.com For Collaboration/Project or A
 ---
 
 ## 🌐 Socials:
-[![LinkedIn](https://www.linkedin.com/in/manoj-bisht-9a26a2254/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manojbisht31072004@gmail.com) 
+![LinkedIn](https://www.linkedin.com/in/manoj-bisht-9a26a2254/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manojbisht31072004@gmail.com) ]
 
 <!-- Snake Game Repo View -->
 
