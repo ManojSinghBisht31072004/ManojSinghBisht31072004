@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Manoj Singh Bisht
 **SDE + AI Engineer || GenAI & RAG Systems || LLM Engineer from India**
 
-Email Me 👉 ✉️ **[your email here]** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ manojbisht31072004@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I'm currently working on:** Building end-to-end GenAI systems — LLM-powered applications, RAG pipelines, and scalable FastAPI microservices for real-world NLP and recommendation use cases
 - 🌱 **I'm currently learning:** Advanced multi-agent orchestration with LangGraph, LLM fine-tuning techniques, and cloud-native MLOps on GCP/Vertex AI
